@@ -1,0 +1,266 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+  font-size: 16px; /* Base para rem */
+}
+
+p {
+  font-weight: 400;
+  color: #303030;
+  font-size: clamp(14px, 1.8vw, 18px);
+  line-height: 1.6;
+}
+
+h2 {
+  font-weight: 500;
+  font-size: clamp(28px, 4vw, 48px);
+  color: #303030;
+}
+
+h3 {
+  font-size: clamp(20px, 3vw, 32px);
+  color: #303030;
+}
+
+section {
+  width: 100%;
+  clear: both; /* Para limpar floats */
+}
+
+/* Header */
+header {
+  position: absolute;
+  z-index: 999;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  box-sizing: border-box;
+}
+
+header img, .logo img {
+  height: clamp(50px, 10vw, 100px);
+  width: auto;
+}
+
+.header_right_actions {
+  display: flex;
+  align-items: center;
+  gap: clamp(10px, 2vw, 30px);
+}
+
+/* Containers gerais */
+.container_top,
+.container_why,
+.container_about,
+.container_magic,
+.beyond_content,
+.container_info,
+.container_infobox,
+.blumar_logos {
+  width: 90%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: clamp(20px, 4vw, 60px) 0;
+}
+
+/* Video Banner - Responsivo com aspect ratio */
+#video-banner {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 */
+  overflow: hidden;
+}
+
+.video-container {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+}
+
+.video-container iframe {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay-content {
+  position: absolute;
+  top: 50%;
+  left: 5%;
+  transform: translateY(-50%);
+  color: white;
+  z-index: 2;
+  width: 80%;
+  text-align: left;
+  padding: 2rem 0;
+}
+
+/* We Believe - Flex em vez de float */
+#we_believe {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.content_believe01 {
+  flex: 1 1 40%;
+  background-color: #F8F8F8;
+  padding: clamp(40px, 8%, 100px) clamp(20px, 5%, 80px);
+}
+
+#content_believe02 {
+  flex: 1 1 60%;
+  padding: clamp(40px, 8%, 100px) 5% 5%;
+}
+
+#container_drag {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;
+  padding: 1rem 0;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+#container_drag::-webkit-scrollbar { display: none; }
+
+.box_believe {
+  flex: 0 0 clamp(280px, 45%, 400px);
+  scroll-snap-align: start;
+}
+
+.box_believe img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Creation Magic / Beyond - Grid */
+.container_magic, .beyond_content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.box_magic, .box_beyond {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+/* Why Blumar */
+.container_box_why {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+/* About Bio - Flex */
+#about_bio {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  align-items: start;
+}
+
+.about_box01 { flex: 0 0 clamp(100px, 20%, 200px); }
+.about_box02 { flex: 1; min-width: 300px; }
+.about_box03 { flex: 1; min-width: 300px; }
+
+/* Timeline - Simplificado para mobile */
+#about_journey {
+  background: #F8F8F8;
+  padding: clamp(40px, 6vw, 80px) 0;
+}
+
+.timeline-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.timeline_01, .timeline_02 {
+  flex: 1 1 100%;
+  text-align: center;
+  padding: 0 5%;
+}
+
+.timeline_divisoria { display: none; } /* Esconde linha em mobile */
+
+/* Brazil */
+#brazil {
+  background: #f0f8ff url("img/mapa.svg") right top / contain no-repeat;
+  min-height: 60vh;
+  padding: clamp(40px, 8vw, 100px) 0;
+  margin-top: 3rem;
+}
+
+.brazil_title {
+  width: 90%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0 5%;
+}
+
+/* Brazil Info */
+.container_infobox {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+/* Footer - Flex */
+footer {
+  background: #e6e1dd;
+  padding: clamp(40px, 6vw, 80px) 5%;
+}
+
+.info_container, .blumar_logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.logos_rodape_compliance, .logos_rodape_represented {
+  flex: 1 1 300px;
+  text-align: center;
+}
+
+/* Login Barra - Já tinha boas media queries, só refinei */
+#login_barra {
+  height: auto; /* Remove height fixa */
+  padding: clamp(15px, 3vw, 30px) 0;
+}
+
+/* Media Queries Gerais */
+@media (max-width: 1024px) {
+  .content_believe01, #content_believe02 { flex: 1 1 100%; }
+}
+
+@media (max-width: 768px) {
+  header { padding: 1rem; flex-direction: column; gap: 1rem; }
+  .header_right_actions { justify-content: center; width: 100%; }
+
+  /* Mostra menu hamburger se existir JS */
+  .menu_top { display: block; }
+
+  #video-banner .overlay-content { text-align: center; left: 50%; transform: translate(-50%, -50%); width: 90%; }
+
+  .timeline_01, .timeline_02 { text-align: center; }
+
+  #brazil { background-position: center top; background-size: 90%; }
+}
+
+@media (max-width: 480px) {
+  h2 { font-size: 1.8rem; }
+  p { font-size: 14px; }
+  #container_drag { gap: 1rem; }
+  .box_believe { flex: 0 0 90%; }
+}
