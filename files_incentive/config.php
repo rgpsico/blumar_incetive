@@ -15,10 +15,10 @@ header('Content-Type: text/html; charset=UTF-8');
 
 // Constantes do projeto
 define('SITE_NAME', 'Incentive');
-define('BASE_URL', 'https://www.blumar.com.br/');
-define('BASE_URL_ASSETS', 'https://www.blumar.com.br/files_incentive/');
+define('BASE_URL', 'http://localhost/incetive');
+define('BASE_URL_ASSETS', 'http://localhost/incetive/files_incentive/');
 define('SITE_LANG', 'en');
-define('BASE_PATH', '/incentive_novo/');
+define('BASE_PATH', '/incetive/');
 
 // Paths
 define('INCLUDES_PATH', __DIR__ . '/includes/');

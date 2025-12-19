@@ -33,7 +33,7 @@ const LANG_STORAGE_KEY = 'selectedLanguageLabelNew';
         }
 
         function updateLanguageButtonHome(flagPath, label, flagEmoji) {
-            const PREFIX = "https://www.blumar.com.br/";
+            const PREFIX = "http://localhost/incetive/";
             
             const btn = document.getElementById('translateBtn');
             const labelSpan = document.querySelector('.drop_label');
@@ -66,7 +66,7 @@ const LANG_STORAGE_KEY = 'selectedLanguageLabelNew';
 
 
         function updateLanguageButtonPage(flagPath, label, flagEmoji) {
-            const PREFIX = "https://www.blumar.com.br/";
+            const PREFIX = "http://localhost/incetive/";
             
             const btn = document.getElementById('translateBtn');
             const labelSpan = document.querySelector('.drop_label');
@@ -128,7 +128,7 @@ const LANG_STORAGE_KEY = 'selectedLanguageLabelNew';
         }
 
         function fixFlagUrl() {
-    const prefix = "https://www.blumar.com.br/";
+    const prefix = "http://localhost/incetive/";
     const img = document.getElementById("currentFlag");
 
     if (!img) return null; // se não existir a imagem

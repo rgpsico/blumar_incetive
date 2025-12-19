@@ -109,7 +109,7 @@
 
     <!-- SCRIPT DE TRADUÇÃO FUNCIONANDO 2025 -->
    
-    <script src="<?php echo BASE_URL; ?>/files_incentive/tradutor_page.js"></script>
+    <script src="<?php echo BASE_URL; ?>/files_incentive/tradutor.js"></script>
 
 
     <title><?php echo isset($page_title) ? $page_title . ' - ' . SITE_NAME : SITE_NAME; ?></title>
@@ -120,7 +120,7 @@
     <header>
 
         <div class="container_top">
-            <img class="logo" src="files_incentive/img/logo_blumar.png" style="width:5%;margin-top:20px; " alt="<?php echo COMPANY_NAME; ?>">
+            <img class="logo" src="<?php echo BASE_URL; ?>/files_incentive/img/logo_blumar.png" style="width:5%;margin-top:20px; " alt="<?php echo COMPANY_NAME; ?>">
 
             <!-- Google Translator oculto -->
             <div id="google_translate_element" style="display:none;"></div>
