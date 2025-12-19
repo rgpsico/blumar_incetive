@@ -1,6 +1,6 @@
 <div class="content_links">
     <?php
-    $menu_items_page = $GLOBALS['menu_items'] ?? [];
+    $menu_items_page = $GLOBALS['menu_items_page'] ?? [];
 
     foreach ($menu_items_page as $item) :
         // Define o target: se não tiver definido, usa _self (mesma aba)
