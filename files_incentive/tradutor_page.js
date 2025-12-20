@@ -1,4 +1,11 @@
 const LANG_STORAGE_KEY = 'selectedLanguageLabelNew';
+const BASE_URL = window.BASE_URL || window.location.origin;
+
+function resolveFlagSrc(flagPath) {
+    if (!flagPath) return '';
+    if (/^https?:\/\//i.test(flagPath)) return flagPath;
+    return BASE_URL.replace(/\/+$/, '') + '/' + String(flagPath).replace(/^\/+/, '');
+}
 
         function translateTo(lang) {
             let attempts = 0;
@@ -33,8 +40,6 @@ const LANG_STORAGE_KEY = 'selectedLanguageLabelNew';
         }
 
         function updateLanguageButtonHome(flagPath, label, flagEmoji) {
-            const PREFIX = "http://localhost/incetive/";
-            
             const btn = document.getElementById('translateBtn');
             const labelSpan = document.querySelector('.drop_label');
             const img = btn ? btn.querySelector('img.bandeiras_drop') : null;
@@ -43,7 +48,7 @@ const LANG_STORAGE_KEY = 'selectedLanguageLabelNew';
             if (img) {
                 if (flagPath) {
                     // monta o caminho final automaticamente
-                    img.src =   flagPath; 
+                    img.src = resolveFlagSrc(flagPath);
                     img.style.display = 'inline-block';
                 } else {
                     img.style.display = 'none';
@@ -66,8 +71,6 @@ const LANG_STORAGE_KEY = 'selectedLanguageLabelNew';
 
 
         function updateLanguageButtonPage(flagPath, label, flagEmoji) {
-            const PREFIX = "http://localhost/incetive/";
-            
             const btn = document.getElementById('translateBtn');
             const labelSpan = document.querySelector('.drop_label');
             const img = btn ? btn.querySelector('img.bandeiras_drop') : null;
@@ -76,7 +79,7 @@ const LANG_STORAGE_KEY = 'selectedLanguageLabelNew';
             if (img) {
                 if (flagPath) {
                     // monta o caminho final automaticamente
-                    img.src = flagPath; 
+                    img.src = resolveFlagSrc(flagPath);
                     img.style.display = 'inline-block';
                 } else {
                     img.style.display = 'none';
@@ -128,7 +131,6 @@ const LANG_STORAGE_KEY = 'selectedLanguageLabelNew';
         }
 
         function fixFlagUrl() {
-    const prefix = "http://localhost/incetive/";
     const img = document.getElementById("currentFlag");
 
     if (!img) return null; // se não existir a imagem
@@ -136,13 +138,13 @@ const LANG_STORAGE_KEY = 'selectedLanguageLabelNew';
     let src = img.getAttribute("src") || "";
 
     // Se já começa com o prefixo, retorna o src atual
-    if (src.startsWith(prefix)) {
+    if (src.startsWith(BASE_URL)) {
         return src;
     }
 
     // Se for caminho relativo, adiciona o prefixo
     // Ex: "files_incentive/img/flags/fr.png"
-    const newSrc = prefix + src.replace(/^\/+/, ""); // remove / duplos
+    const newSrc = BASE_URL.replace(/\/+$/, '') + '/' + src.replace(/^\/+/, ""); // remove / duplos
 
     // Atualiza o src da imagem
     img.setAttribute("src", newSrc);

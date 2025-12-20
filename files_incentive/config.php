@@ -13,10 +13,17 @@ date_default_timezone_set('America/Sao_Paulo');
 // Definir encoding
 header('Content-Type: text/html; charset=UTF-8');
 
+// Carrega .env quando existir
+require_once __DIR__ . '/env.php';
+$env = [];
+if (file_exists(__DIR__ . '/.env')) {
+    $env = loadEnv(__DIR__ . '/.env');
+}
+
 // Constantes do projeto
 define('SITE_NAME', 'Incentive');
-define('BASE_URL', 'http://localhost/incetive');
-define('BASE_URL_ASSETS', 'http://localhost/incetive/files_incentive/');
+define('BASE_URL', rtrim($env['BASE_URL'] ?? 'http://localhost/incetive', '/'));
+define('BASE_URL_ASSETS', BASE_URL . '/files_incentive/');
 define('SITE_LANG', 'en');
 define('BASE_PATH', '/incetive/');
 

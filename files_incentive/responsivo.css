@@ -264,3 +264,18 @@ footer {
   #container_drag { gap: 1rem; }
   .box_believe { flex: 0 0 90%; }
 }
+
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.section-grid {
+  display: flex;
+  gap: 24px;
+}
+.section-grid > div {
+  flex: 1;
+}
