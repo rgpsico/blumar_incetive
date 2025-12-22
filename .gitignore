@@ -1,0 +1,50 @@
+# Node.js / Vue.js
+node_modules/
+npm-debug.log
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Arquivos de build/compilação do Vue
+/dist
+/.vite
+/.nuxt
+/.output
+/.vuepress/dist
+
+# Arquivos de ambiente
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# Arquivos de log e cache
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# Arquivos temporários
+*.tmp
+*.temp
+*~
+
+# Pacotes e dependências locais (caso tenha vendor do

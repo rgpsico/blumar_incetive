@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Incentive</title>
+    <link rel="stylesheet" href="/files_incentive/estilo.css" />
+    <link rel="stylesheet" href="/files_incentive/responsivo.css" />
+    <link rel="stylesheet" href="/files_incentive/vue_overrides.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+      (function () {
+        var base = "<%= VUE_APP_BASE_URL %>";
+        window.BASE_URL = base ? base.replace(/\/+$/, "") : "";
+      })();
+    </script>
+    <style>
+      .goog-te-banner-frame.skiptranslate {
+        display: none !important;
+      }
+
+      body {
+        top: 0 !important;
+      }
+
+      .goog-te-spinner-pos,
+      div#goog-gt-tt,
+      .goog-te-balloon-frame,
+      .goog-te-menu-frame,
+      .goog-te-banner,
+      .goog-te-menu2,
+      .goog-tooltip,
+      .goog-tooltip:hover,
+      .goog-text-highlight,
+      .VIpgJd-ZVi9od-ORHb,
+      body.VIpgJd-ZVi9od-ORHb,
+      html.VIpgJd-ZVi9od-ORHb {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+      }
+
+      .VIpgJd-ZVi9od-aZ2wEe,
+      .VIpgJd-ZVi9od-ORHb-OEVmcd,
+      .VIpgJd-ZVi9od-xl07Ob-lTBxed {
+        display: none !important;
+      }
+
+      iframe.goog-te-banner-frame {
+        display: none !important;
+      }
+
+      iframe[id^=":"] {
+        display: none !important;
+      }
+    </style>
+    <script type="text/javascript">
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement(
+          {
+            pageLanguage: "pt",
+            includedLanguages: "pt,en,es,fr,de,it,ja,ar",
+            autoDisplay: false
+          },
+          "google_translate_element"
+        );
+      }
+    </script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  </head>
+  <body>
+    <noscript>
+      <strong>Ative o JavaScript para ver o site.</strong>
+    </noscript>
+    <div id="app"></div>
+    <script src="/files_incentive/tradutor.js"></script>
+    <script src="/files_incentive/script.js"></script>
+    <script src="/files_incentive/script_drag.js"></script>
+    <script src="/files_incentive/video.js"></script>
+  </body>
+</html>
